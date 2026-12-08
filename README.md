@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=47e90e1f83" alt="Timothy Afolami, AI Forward Deployed Engineer" width="100%">
+  <img src="assets/hero.svg?v=f2a766abb8" alt="Timothy Afolami, AI Forward Deployed Engineer" width="100%">
 </div>
 
 <div align="center">
@@ -20,11 +20,11 @@
 ## Activity
 
 <div align="center">
-  <img src="assets/activity.svg?v=84cf7cb5cd" alt="Contribution activity over the past year" width="100%">
+  <img src="assets/activity.svg?v=7932bdb365" alt="Contribution activity over the past year" width="100%">
 </div>
 
 <!--START:streak-->
-<sub>**41,286** contributions · **347/367** days active · **136-day** longest streak</sub>
+<sub>**41,301** contributions · **347/367** days active · **136-day** longest streak</sub>
 <!--END:streak-->
 
 ## More work
@@ -112,6 +112,6 @@ marks the top 1% of days**, which a single-hue ramp buries among the merely busy
   <a href="mailto:timmyafolami8469@gmail.com">Email</a>
   <br><br>
   <sub>Open to problems in ML systems, LLM infrastructure, and applied AI · rebuilt <!--START:updated-->
-08 December 2026, 00:37 UTC
+08 December 2026, 06:27 UTC
 <!--END:updated--></sub>
 </div>
