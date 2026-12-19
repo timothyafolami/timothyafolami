@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg?v=af1565ce50" alt="Timothy Afolami, AI Forward Deployed Engineer" width="100%">
+  <img src="assets/hero.svg?v=46e5fc4f2b" alt="Timothy Afolami, AI Forward Deployed Engineer" width="100%">
 </div>
 
 <div align="center">
@@ -20,11 +20,11 @@
 ## Activity
 
 <div align="center">
-  <img src="assets/activity.svg?v=91f7f448dc" alt="Contribution activity over the past year" width="100%">
+  <img src="assets/activity.svg?v=064b99bda5" alt="Contribution activity over the past year" width="100%">
 </div>
 
 <!--START:streak-->
-<sub>**44,141** contributions · **351/370** days active · **136-day** longest streak</sub>
+<sub>**44,275** contributions · **352/371** days active · **136-day** longest streak</sub>
 <!--END:streak-->
 
 ## More work
@@ -61,12 +61,12 @@
 **Systems lab**: Rust · C++ · Java, where the point is watching one idea change shape as the runtime changes
 
 <!--START:languages-->
-`Python     ` █████████████░░░░░░░  66.7%  <sub>6.4 MB</sub>
+`Python     ` █████████████░░░░░░░  66.3%  <sub>6.4 MB</sub>
 `JavaScript ` █░░░░░░░░░░░░░░░░░░░   6.7%  <sub>643 KB</sub>
 `Go         ` █░░░░░░░░░░░░░░░░░░░   6.2%  <sub>593 KB</sub>
+`Rust       ` █░░░░░░░░░░░░░░░░░░░   5.1%  <sub>495 KB</sub>
 `Java       ` █░░░░░░░░░░░░░░░░░░░   5.1%  <sub>488 KB</sub>
-`Rust       ` █░░░░░░░░░░░░░░░░░░░   4.7%  <sub>452 KB</sub>
-`C++        ` █░░░░░░░░░░░░░░░░░░░   4.5%  <sub>428 KB</sub>
+`C++        ` █░░░░░░░░░░░░░░░░░░░   4.4%  <sub>428 KB</sub>
 
 <sub>By bytes across public repos. Notebooks excluded, since `.ipynb` size is mostly embedded output images rather than code. 2 repos with a committed virtualenv skipped.</sub>
 <!--END:languages-->
@@ -112,6 +112,6 @@ marks the top 1% of days**, which a single-hue ramp buries among the merely busy
   <a href="mailto:timmyafolami8469@gmail.com">Email</a>
   <br><br>
   <sub>Open to problems in ML systems, LLM infrastructure, and applied AI · rebuilt <!--START:updated-->
-18 December 2026, 18:20 UTC
+19 December 2026, 00:32 UTC
 <!--END:updated--></sub>
 </div>
